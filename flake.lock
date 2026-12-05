@@ -1,0 +1,169 @@
+{
+  "nodes": {
+    "assets": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796508504,
+        "narHash": "sha256-k7b7LednbbvuRF95xX9FTb58mlsJ0ZH0PdIzrIaVHqs=",
+        "ref": "main",
+        "rev": "1bdda073f9da13d1105cd9dd5dde8244864b8ae7",
+        "revCount": 1,
+        "type": "git",
+        "url": "ssh://git@github.com/ichizure/assets.git"
+      },
+      "original": {
+        "ref": "main",
+        "type": "git",
+        "url": "ssh://git@github.com/ichizure/assets.git"
+      }
+    },
+    "home-manager": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796442876,
+        "narHash": "sha256-VjVgiw06w0p7noFCoSdJb61D+RtM8mHN+z3WCBzjlGA=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "40c962e04f1b4b9cc9d3c2cbffd353671569e064",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "mujo": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796508533,
+        "narHash": "sha256-nSxweVTDsUmcgoDPL9QDPW/g62GQSnh/sj9Ag7Qyk9A=",
+        "ref": "main",
+        "rev": "1d32380fea9bf803dd3fa54b7186a946fb514e8d",
+        "revCount": 1,
+        "type": "git",
+        "url": "ssh://git@github.com/ichizure/mujo.git"
+      },
+      "original": {
+        "ref": "main",
+        "type": "git",
+        "url": "ssh://git@github.com/ichizure/mujo.git"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "quickshell": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1792651682,
+        "narHash": "sha256-TiCGqLMpNIy7FERewgfKVluPsLVF96uc6x6xwZnMjdQ=",
+        "ref": "refs/heads/master",
+        "rev": "9b0f339b19057f4731bf3b48293307d7ef241671",
+        "revCount": 879,
+        "type": "git",
+        "url": "https://git.outfoxxed.me/outfoxxed/quickshell"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://git.outfoxxed.me/outfoxxed/quickshell"
+      }
+    },
+    "rex": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796314905,
+        "narHash": "sha256-XsMHbwTwIsvGv53ffvOh1uXjt6u3FiDJWQxrCCQEXO0=",
+        "type": "tarball",
+        "url": "https://pkgs.superlogical.com/rex/nix/stable/1.0.1.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://pkgs.superlogical.com/rex/nix/stable.tar.gz"
+      }
+    },
+    "root": {
+      "inputs": {
+        "assets": "assets",
+        "home-manager": "home-manager",
+        "mujo": "mujo",
+        "nixpkgs": "nixpkgs",
+        "quickshell": "quickshell",
+        "rex": "rex",
+        "rust-overlay": "rust-overlay",
+        "settings": "settings"
+      }
+    },
+    "rust-overlay": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796466421,
+        "narHash": "sha256-INKS/ZtvjXLYYer6IiYuZWTOlThOO5mYU5YprZkA4jc=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "3c1261f35bbe790053bfd44c4878ff968f70842e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
+    "settings": {
+      "locked": {
+        "lastModified": 1796510081,
+        "narHash": "sha256-mAErpE4yaRC+HQdGRTVs0+tdLjI9pJppqGfRj1erNMo=",
+        "ref": "main",
+        "rev": "462ad683e0a6a4b915a061612eb28d6a953d4a7c",
+        "revCount": 1,
+        "type": "git",
+        "url": "ssh://git@github.com/ichizure/settings.git"
+      },
+      "original": {
+        "ref": "main",
+        "type": "git",
+        "url": "ssh://git@github.com/ichizure/settings.git"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
